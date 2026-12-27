@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #0aad0a;
+  --primary-hover: #088a08;
+  --primary-light: #e8f7e8;
+}
+
+@theme inline {
+  --color-primary: #0aad0a;
+  --color-primary-hover: #088a08;
+  --color-primary-light: #e8f7e8;
+  --font-sans: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #21313c;
+  background-color: #f8f9fa;
+  overflow-x: hidden;
+}
+
+/* FreshCart Utility Classes */
+.swiper-pagination-bullet-active {
+  background: #0aad0a !important;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-1 {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
